@@ -1,6 +1,6 @@
 # FitTrack – Ekran Görüntüleri
 
-**Öğrenci:** Serkan Yaylacı (2410238523)  
+**Öğrenci:** Ayberk Şahinöz (2410238538)  
 **Uygulama:** FitTrack – Fiziksel Aktivite Takip Uygulaması
 
 ---

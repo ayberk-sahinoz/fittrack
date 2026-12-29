@@ -1,7 +1,7 @@
 # FitTrack – Fiziksel Aktivite Takip Uygulaması
 
 **Ders:** Mobil Programlama  
-**Öğrenci:** Serkan Yaylacı (2410238523)  
+**Öğrenci:** Ayberk Şahinöz (2410238538)  
 **Dil & Framework:** JavaScript, React Native – Expo (Expo Router)  
 **Veritabanı & Kimlik Doğrulama:** Firebase Authentication, Cloud Firestore  
 **Tipografi:** Marck Script (Başlıklar), Andika (Genel Metinler)
